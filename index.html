@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FreshHarvest — sayuran segar pilihan, langsung dari kebun ke rumah Anda.">
+  <title>FreshHarvest — Fresh from the Farm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">Fresh from the farm, delivered with care <span>✦</span> Gratis ongkir untuk pesanan di atas Rp150.000</div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="FreshHarvest beranda"><span class="brand-mark">f.</span><span>fresh<span class="brand-light">harvest</span></span></a>
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="#home">Beranda</a>
+      <a href="#products">Produk</a>
+      <a href="#story">Tentang Kami</a>
+      <a href="#footer">Kontak</a>
+    </nav>
+    <div class="header-actions">
+      <a class="login-link" href="login.html">Masuk <span>↗</span></a>
+      <button class="icon-button search-toggle" id="searchToggle" aria-label="Cari produk">⌕</button>
+      <a class="cart-link" href="#cart" id="cartOpen" aria-label="Keranjang belanja">♧ <span>Keranjang</span><b class="cart-count" id="cartCount">0</b></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> GOOD FOOD, GOOD MOOD</div>
+        <h1>Kesegaran alam,<br><em>untuk hidup</em> lebih baik.</h1>
+        <p>Pilih sayuran segar berkualitas yang dipanen dengan penuh perhatian. Dari kebun pilihan, langsung menuju meja makan Anda.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#products">Belanja Sekarang <span>↗</span></a>
+          <a class="text-link" href="#story">Kenali FreshHarvest <span>→</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="avatar-stack"><span>🥬</span><span>🥕</span><span>🥦</span></div>
+          <div><strong>1.200+</strong><small>Pelanggan bahagia</small></div>
+          <div class="proof-divider"></div>
+          <div><strong>4.9/5</strong><small>Rating pelanggan</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="hero-note"><span class="note-icon">✳</span><div><strong>100% Fresh</strong><small>Dipilih setiap hari</small></div></div>
+        <div class="hero-side-label">NATURALLY GOOD · SINCE 2024</div>
+      </div>
+      <div class="hero-index">01 <span>/</span> 03</div>
+    </section>
+
+    <section class="benefits section-wrap">
+      <div class="benefit"><span class="benefit-icon">✿</span><div><strong>Segar Setiap Hari</strong><small>Dipilih langsung dari kebun</small></div></div>
+      <div class="benefit"><span class="benefit-icon">♧</span><div><strong>100% Alami</strong><small>Tanpa bahan pengawet</small></div></div>
+      <div class="benefit"><span class="benefit-icon">⌁</span><div><strong>Antar ke Rumah</strong><small>Praktis dan tepat waktu</small></div></div>
+      <div class="benefit"><span class="benefit-icon">♡</span><div><strong>Petani Lokal</strong><small>Dukung hasil bumi lokal</small></div></div>
+    </section>
+
+    <section class="products-section section-wrap" id="products">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> OUR FRESH PICKS</div><h2>Belanja yang <em>lebih segar.</em></h2><p>Temukan bahan terbaik untuk hidangan istimewa setiap hari.</p></div>
+        <a class="text-link desktop-link" href="#products">Lihat semua produk <span>→</span></a>
+      </div>
+      <div class="shop-toolbar">
+        <div class="category-list" id="categoryList">
+          <button class="category-chip active" data-category="Semua">Semua</button>
+          <button class="category-chip" data-category="Sayuran Daun">Sayuran Daun</button>
+          <button class="category-chip" data-category="Sayuran Buah">Sayuran Buah</button>
+          <button class="category-chip" data-category="Umbi-umbian">Umbi-umbian</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="productSearch" type="search" placeholder="Cari sayuran..." aria-label="Cari sayuran"></label>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="emptyState">Produk tidak ditemukan. Coba kata kunci lain.</div>
+      <div class="products-bottom"><span>Menampilkan pilihan terbaik dari kebun kami</span><a class="text-link" href="#products">Jelajahi produk <span>→</span></a></div>
+    </section>
+
+    <section class="story-section section-wrap" id="story">
+      <div class="story-image"><div class="story-stamp">GROWN<br>WITH<br><em>CARE</em></div></div>
+      <div class="story-copy"><div class="eyebrow"><span class="eyebrow-line"></span> OUR LITTLE STORY</div><h2>Baik untuk tubuh,<br><em>baik untuk bumi.</em></h2><p>Kami percaya makanan yang baik dimulai dari bahan yang baik. FreshHarvest bekerja sama dengan petani lokal untuk menghadirkan sayuran pilihan yang segar, berkualitas, dan dipanen sesuai musim.</p><div class="story-stats"><div><strong>25+</strong><small>Mitra petani</small></div><div><strong>100%</strong><small>Produk pilihan</small></div><div><strong>Fresh</strong><small>Setiap hari</small></div></div><a class="button button-outline" href="#products">Temukan produk kami <span>↗</span></a></div>
+    </section>
+
+    <section class="quote-section section-wrap"><span class="quote-mark">“</span><p>Makan lebih baik bukan tentang menjadi sempurna. Ini tentang memilih yang lebih segar, satu hidangan setiap waktu.</p><span class="quote-author">THE FRESHHARVEST PROMISE</span></section>
+
+    <section class="newsletter section-wrap"><div><div class="eyebrow"><span class="eyebrow-line"></span> STAY FRESH</div><h2>Kabar segar, langsung<br><em>ke inbox Anda.</em></h2><p>Dapatkan info produk baru, inspirasi resep, dan penawaran spesial.</p></div><form id="newsletterForm" class="newsletter-form"><label for="newsletterEmail">Alamat email Anda</label><div class="newsletter-input"><input id="newsletterEmail" type="email" placeholder="nama@email.com" required><button type="submit" aria-label="Daftar newsletter">→</button></div><small id="newsletterMessage">Dengan berlangganan, Anda menyetujui menerima kabar dari kami.</small></form></section>
+  </main>
+
+  <footer class="site-footer" id="footer"><div class="footer-main section-wrap"><div class="footer-brand"><a class="brand brand-white" href="#home"><span class="brand-mark">f.</span><span>fresh<span class="brand-light">harvest</span></span></a><p>Kesegaran sederhana untuk kehidupan yang lebih baik. Dari kebun lokal, untuk keluarga Indonesia.</p></div><div class="footer-column"><strong>Jelajahi</strong><a href="#home">Beranda</a><a href="#products">Produk</a><a href="#story">Tentang Kami</a></div><div class="footer-column"><strong>Bantuan</strong><a href="#footer">Cara Belanja</a><a href="#footer">Pengiriman</a><a href="#footer">Hubungi Kami</a></div><div class="footer-column"><strong>Temukan Kami</strong><span>Instagram</span><span>WhatsApp</span><span>hello@freshharvest.id</span></div></div><div class="footer-bottom section-wrap"><span>© 2025 FreshHarvest. Made with care.</span><span>Fresh food. Better days. <b>✳</b></span></div></footer>
+
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang belanja" aria-hidden="true">
+    <div class="drawer-header"><div><span class="eyebrow">YOUR BASKET</span><h3>Keranjang <em>Belanja</em></h3></div><button class="close-button" id="cartClose" aria-label="Tutup keranjang">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>♧</span><h4>Keranjang masih kosong</h4><p>Yuk, pilih sayuran segar favoritmu.</p><button class="button button-primary" id="continueShopping">Mulai Belanja</button></div>
+    <div class="cart-footer hidden" id="cartFooter"><div class="subtotal-row"><span>Subtotal</span><strong id="cartSubtotal">Rp0</strong></div><small>Biaya pengiriman dihitung saat konfirmasi pesanan.</small><button class="button button-primary checkout-button" id="checkoutButton">Lanjut ke Checkout <span>→</span></button></div>
+  </aside>
+
+  <div class="modal-backdrop hidden" id="checkoutModal">
+    <div class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="close-button modal-close" id="checkoutClose" aria-label="Tutup">×</button>
+      <div class="eyebrow"><span class="eyebrow-line"></span> ALMOST THERE</div>
+      <h2 id="checkoutTitle">Selesaikan <em>pesanan.</em></h2>
+      <p class="modal-intro">Ini adalah checkout demo untuk portofolio. Tidak ada pembayaran sungguhan.</p>
+      <form id="checkoutForm" class="checkout-form">
+        <label>Nama lengkap<input name="name" type="text" placeholder="Nama Anda" required></label>
+        <label>Nomor WhatsApp<input name="phone" type="tel" placeholder="08xxxxxxxxxx" required></label>
+        <label>Alamat pengiriman<textarea name="address" rows="3" placeholder="Alamat lengkap..." required></textarea></label>
+        <div class="checkout-total"><span>Total pesanan</span><strong id="checkoutTotal">Rp0</strong></div>
+        <button class="button button-primary checkout-button" type="submit">Buat Pesanan Demo <span>→</span></button>
+      </form>
+      <div class="order-success hidden" id="orderSuccess"><span>✓</span><h3>Pesanan demo berhasil!</h3><p>Terima kasih sudah mencoba FreshHarvest. Ini hanya simulasi, tidak ada pesanan yang dikirim.</p><button class="button button-primary" id="successClose">Kembali ke Toko</button></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
